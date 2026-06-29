@@ -15,62 +15,7 @@ const projects = [
     description: "A visual journey through the raw beauty of the natural world.",
     videoUrl: "https://www.youtube.com/embed/nxvgbznKkI0",
   },
-  {
-    title: "3061 Week 2 - Tracking Practice",
-    category: "Exercise",
-    year: "2026",
-    description: "Focused on improving camera movement and coordination, while also developing actors’ responsiveness and teamwork on set.",
-    videoUrl: "https://www.youtube.com/embed/UGnFzjueRHs",
-  },
-  {
-    title: "3061 Week 3 - Light and Shadow Practice",
-    category: "Exercise",
-    year: "2026",
-    description: "Explored lighting techniques through indoor and outdoor setups, enhancing both acting performance and visual storytelling.",
-    videoUrl: "https://www.youtube.com/embed/bk6a2hfYDno",
-  },
-  {
-    title: "3061 Week 4 - Sound Practice",
-    category: "Exercise",
-    year: "2026",
-    description: "Learned microphone use and sound recording in different environments, strengthening both technical skills and team collaboration.",
-    videoUrl: "https://www.youtube.com/embed/02mhUN6FVR0",
-  },
-  {
-    title: "3061 Week 5 - Coverage and Blocking",
-    category: "Exercise",
-    year: "2026",
-    description: "Used shot composition and blocking to build tension and clearly convey narrative relationships within a scene.",
-    videoUrl: "https://www.youtube.com/embed/Ff0CFwJ8Ohg",
-  },
-  {
-    title: "3061 Week 7 - Mirror",
-    category: "Mirror",
-    year: "2026",
-    description: "Practiced symmetrical composition and mirrored movement to improve spatial awareness and shooting precision.",
-    videoUrl: "https://www.youtube.com/embed/sFV3HzfkjRs",
-  },
-  {
-    title: "3061 Week 7 - Subtextual",
-    category: "Subtextual",
-    year: "2026",
-    description: "Created a story without dialogue, focusing on visual storytelling and non-verbal communication.",
-    videoUrl: "https://www.youtube.com/embed/RDwCrI-OW5g",
-  },
-   {
-    title: "3061 Week 8 - The Convenience",
-    category: "Subtextual",
-    year: "2026",
-    description: "Collaborated on filming a short narrative, improving coordination across roles and gaining practical production experience.",
-    videoUrl: "https://www.youtube.com/embed/yIU7nx7eoz4",
-  },
-  {
-    title: "3061 Assignment 1",
-    category: "Assignment",
-    year: "2026",
-    description: "Major assignment project.",
-    videoUrl: "https://www.youtube.com/embed/IlgLaBpWvfw",
-  },
+  
 ];
 
 export default function Projects() {
